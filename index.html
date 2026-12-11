@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gezondeten.nl is taking a break</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 42 29'%3E%3Cpath fill='%234bcfa7' d='M40.13 23.61c1.61-2.34 1.58-3.37 1.63-4.48.2-4.88-1.63-9.77-4.89-13.43C33.21 1.83 27.31 0 19.77 0A69.03 69.03 0 001.45 3.05c-1.6.5-1.78 1.78-1.01 3.26 9.56 14.86 19.13 22.4 28.09 22.4 4.47 0 9.07-1.42 11.6-5.1z'/%3E%3C/svg%3E">
+<style>
+  @font-face {
+    font-family: "Poppins";
+    src: url("https://cdn.jsdelivr.net/npm/@fontsource/poppins/files/poppins-latin-300-normal.woff2") format("woff2");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Poppins";
+    src: url("https://cdn.jsdelivr.net/npm/@fontsource/poppins/files/poppins-latin-600-normal.woff2") format("woff2");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+  }
+  :root {
+    --mint: #4bcfa7;
+    --green: #37b591;
+    --forest: #244f45;
+    --ink: #444444;
+    --bg: #f5f9f8;
+    --soft: #eff4f3;
+    --line: #e2ebe8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { min-height: 100%; overflow-x: hidden; }
+  body {
+    position: relative;
+    overflow-x: hidden;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-size: 17px;
+    line-height: 1.7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+  }
+  .bg { position: fixed; inset: 0; overflow: hidden; z-index: 0; pointer-events: none; }
+  .leaf {
+    position: absolute;
+    z-index: 0;
+    pointer-events: none;
+  }
+  .leaf--one { width: 340px; top: -60px; right: -90px; opacity: .16; transform: rotate(-18deg); }
+  .leaf--two { width: 260px; bottom: -50px; left: -80px; opacity: .12; transform: rotate(160deg); }
+  main {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 600px;
+    background: #fff;
+    border-radius: 24px;
+    padding: 52px 52px 44px;
+    box-shadow: 0 18px 50px rgba(36, 79, 69, .08);
+  }
+  .logo { position: relative; display: block; width: 190px; margin-bottom: 40px; }
+  .logo img { display: block; width: 100%; height: auto; }
+  .logo .apple-leaf {
+    position: absolute;
+    left: 29.3%;
+    top: -2.5%;
+    width: 5.2%;
+    height: auto;
+    transform-origin: 100% 50%;
+    animation: leafSway 2s ease infinite;
+  }
+  @keyframes leafSway {
+    0% { transform: rotate(-7deg); }
+    12% { transform: rotate(-3deg); }
+    26% { transform: rotate(2deg); }
+    33% { transform: rotate(-2deg); }
+    52% { transform: rotate(4deg); }
+    78% { transform: rotate(2deg); }
+    94% { transform: rotate(-3deg); }
+    100% { transform: rotate(-7deg); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .logo .apple-leaf { animation: none; transform: rotate(-3deg); }
+  }
+  .nl {
+    margin-top: 22px;
+    margin-bottom: 0;
+    font-size: 14px;
+    color: #7a9891;
+  }
+  h1 {
+    font-weight: 300;
+    font-size: 40px;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    margin-bottom: 22px;
+  }
+  h1 strong { font-weight: 600; color: var(--forest); }
+  p { margin-bottom: 16px; }
+  a { color: var(--green); font-weight: 600; text-decoration: none; border-bottom: 2px solid rgba(75, 207, 167, .35); }
+  a:hover { border-bottom-color: var(--mint); }
+  .note {
+    margin-top: 30px;
+    background: var(--soft);
+    border-radius: 16px;
+    padding: 22px 24px;
+    font-size: 15px;
+    line-height: 1.65;
+  }
+  .note p { margin-bottom: 12px; }
+  .note p:last-child { margin-bottom: 0; }
+  .note strong { display: block; font-weight: 600; color: var(--forest); }
+  @media (max-width: 560px) {
+    main { padding: 38px 26px 30px; border-radius: 20px; }
+    .logo { width: 160px; margin-bottom: 32px; }
+    h1 { font-size: 31px; }
+    .leaf--one { width: 220px; right: -80px; }
+    .leaf--two { display: none; }
+  }
+</style>
+</head>
+<body>
+  <div class="bg" aria-hidden="true">
+  <svg class="leaf leaf--one" viewBox="0 0 42 29" aria-hidden="true"><path fill="#4bcfa7" d="M40.13 23.61c1.61-2.34 1.58-3.37 1.63-4.48.2-4.88-1.63-9.77-4.89-13.43C33.21 1.83 27.31 0 19.77 0A69.03 69.03 0 001.45 3.05c-1.6.5-1.78 1.78-1.01 3.26 9.56 14.86 19.13 22.4 28.09 22.4 4.47 0 9.07-1.42 11.6-5.1z"/></svg>
+  <svg class="leaf leaf--two" viewBox="0 0 42 29" aria-hidden="true"><path fill="#37b591" d="M40.13 23.61c1.61-2.34 1.58-3.37 1.63-4.48.2-4.88-1.63-9.77-4.89-13.43C33.21 1.83 27.31 0 19.77 0A69.03 69.03 0 001.45 3.05c-1.6.5-1.78 1.78-1.01 3.26 9.56 14.86 19.13 22.4 28.09 22.4 4.47 0 9.07-1.42 11.6-5.1z"/></svg>
+  </div>
+
+  <main>
+    <div class="logo">
+      <svg class="apple-leaf" viewBox="0 0 42 29" aria-hidden="true"><path fill="#4bcfa7" d="M40.13 23.61c1.61-2.34 1.58-3.37 1.63-4.48.2-4.88-1.63-9.77-4.89-13.43C33.21 1.83 27.31 0 19.77 0A69.03 69.03 0 001.45 3.05c-1.6.5-1.78 1.78-1.01 3.26 9.56 14.86 19.13 22.4 28.09 22.4 4.47 0 9.07-1.42 11.6-5.1z"/></svg>
+      <img src="/logo.svg" alt="Gezondeten.nl" width="190" height="35">
+    </div>
+
+    <h1>We're taking <strong>a&nbsp;break</strong></h1>
+
+    <p>After years of telling everyone to eat their vegetables, Gezondeten.nl is taking a break of its own. The articles, tools and expert pages are offline for&nbsp;now.</p>
+
+    <p>Thanks for reading along over the years.</p>
+
+    <div class="note">
+      <p><strong>Are you a nutrition expert on our platform?</strong> Your profile is offline too. You don't need to do anything.</p>
+    </div>
+
+    <p class="nl" lang="nl">Gezondeten.nl neemt even pauze. Bedankt dat je al die jaren hebt meegelezen!</p>
+  </main>
+</body>
+</html>
